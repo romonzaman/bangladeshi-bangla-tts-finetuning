@@ -73,10 +73,10 @@ class TTS:
         return " ".join([word for word in _words if word is not None])
     
     def model_synthesizer(self, model_path="models/pytorch_model.pth", config_path="models/config.json"):
-        model =Synthesizer(
-            model_path,
-            config_path,
-            use_cuda = True if torch.cuda.is_available() else False,
+        model = Synthesizer(
+            tts_checkpoint=model_path,
+            tts_config_path=config_path,
+            use_cuda=torch.cuda.is_available(),
         )
         return model
 

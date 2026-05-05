@@ -1,5 +1,5 @@
 # Use Node.js 18 alpine image
-FROM node:18-alpine
+FROM --platform=linux/amd64 node:18-alpine
 
 # Set working directory
 WORKDIR /app
